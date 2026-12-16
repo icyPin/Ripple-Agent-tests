@@ -1,0 +1,12 @@
+{
+  "notice_id": "notice_001",
+  "order_number": "CDSCO/SYN/2026/001",
+  "source_type": "order",
+  "api": "Carbimazole",
+  "adverse_reaction": "Agranulocytosis",
+  "scope": {
+    "route": "oral",
+    "dosage_form": "tablet"
+  },
+  "action_phrase": "update package insert to include Agranulocytosis within 30 days"
+}

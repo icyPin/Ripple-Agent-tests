@@ -1,0 +1,2 @@
+CDSCO Circular (Ref: CDSCO/SYN/2026/004, 15 Mar 2026)
+Stakeholders are reminded to renew expiring Digital Signature Certificates on the SUGAM portal 15 days before expiry. No product action is required.

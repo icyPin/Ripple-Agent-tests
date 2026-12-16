@@ -1,0 +1,12 @@
+{
+  "notice_id": "notice_003",
+  "order_number": "CDSCO/SYN/2026/003",
+  "source_type": "recommendation",
+  "api": "Azithromycin",
+  "adverse_reaction": "QT prolongation",
+  "scope": {
+    "route": "oral",
+    "dosage_form": "tablet"
+  },
+  "action_phrase": "add QT prolongation to the warnings section of prescribing information"
+}

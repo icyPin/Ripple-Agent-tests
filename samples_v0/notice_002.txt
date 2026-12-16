@@ -1,0 +1,2 @@
+IPC-PvPI Safety Alert (Ref: PVPI/SYN/2026/002, 02 Mar 2026)
+Healthcare professionals are alerted to monitor patients receiving Vancomycin for DRESS syndrome and report suspected ADRs to PvPI.

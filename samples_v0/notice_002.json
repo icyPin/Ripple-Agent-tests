@@ -1,0 +1,12 @@
+{
+  "notice_id": "notice_002",
+  "order_number": "PVPI/SYN/2026/002",
+  "source_type": "safety_alert",
+  "api": "Vancomycin",
+  "adverse_reaction": "DRESS syndrome",
+  "scope": {
+    "route": "unknown",
+    "dosage_form": "unknown"
+  },
+  "action_phrase": "monitor patients for DRESS and report suspected ADRs to PvPI"
+}
